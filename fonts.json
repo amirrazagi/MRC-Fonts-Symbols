@@ -1,0 +1,3167 @@
+{
+ "version": 1,
+ "updated": "2026-12-23",
+ "language": "symbols",
+ "base": "https://raw.githubusercontent.com/amirrazagi/MRC-Fonts-Symbols/main/",
+ "categories": [
+  {
+   "id": "icons",
+   "en": "Icons & Symbols",
+   "fa": "آیکون و نماد"
+  },
+  {
+   "id": "frames",
+   "en": "Ornaments & Frames",
+   "fa": "تزئینات و قاب"
+  },
+  {
+   "id": "logos",
+   "en": "Logos",
+   "fa": "لوگو"
+  },
+  {
+   "id": "misc",
+   "en": "Uncategorized",
+   "fa": "نامشخص"
+  }
+ ],
+ "families": [
+  {
+   "id": "abo-thar",
+   "name": "Abo-thar",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/abo-thar/abo-thar-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 112632
+    }
+   ]
+  },
+  {
+   "id": "ac",
+   "name": "AC",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ac/ac-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 23920
+    }
+   ]
+  },
+  {
+   "id": "acad-eref",
+   "name": "Acad Eref",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/acad-eref/acad-eref-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 7640
+    }
+   ]
+  },
+  {
+   "id": "acs-zomorrod",
+   "name": "ACS Zomorrod",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/acs-zomorrod/acs-zomorrod-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 46616
+    }
+   ]
+  },
+  {
+   "id": "aigdt",
+   "name": "AIGDT",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/aigdt/aigdt-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 28100
+    }
+   ]
+  },
+  {
+   "id": "al-hadith1",
+   "name": "Al-Hadith1",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/al-hadith1/al-hadith1-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 137856
+    }
+   ]
+  },
+  {
+   "id": "al-hadith2",
+   "name": "Al-Hadith2",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/al-hadith2/al-hadith2-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 110192
+    }
+   ]
+  },
+  {
+   "id": "al-homam",
+   "name": "Al-Homam",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/al-homam/al-homam-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 107796
+    }
+   ]
+  },
+  {
+   "id": "al-kharashi",
+   "name": "Al-Kharashi",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/al-kharashi/al-kharashi-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 93064
+    }
+   ]
+  },
+  {
+   "id": "al-kharashi-66-koufi",
+   "name": "Al-Kharashi 66 Koufi",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/al-kharashi-66-koufi/al-kharashi-66-koufi-bold.ttf",
+     "label": "Bold",
+     "label_fa": "ضخیم",
+     "size": 34308
+    }
+   ]
+  },
+  {
+   "id": "al-kharashi-alt",
+   "name": "Al-Kharashi Alt",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/al-kharashi-alt/al-kharashi-alt-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 115540
+    }
+   ]
+  },
+  {
+   "id": "al-kharashi-alt-classic",
+   "name": "Al-Kharashi Alt Classic",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/al-kharashi-alt-classic/al-kharashi-alt-classic-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 179540
+    }
+   ]
+  },
+  {
+   "id": "al-kharashi-koufi",
+   "name": "Al-Kharashi Koufi",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/al-kharashi-koufi/al-kharashi-koufi-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 104356
+    }
+   ]
+  },
+  {
+   "id": "al-kharashi-saleh-moshmat-kaim",
+   "name": "Al-Kharashi Saleh Moshmat Kaim",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/al-kharashi-saleh-moshmat-kaim/al-kharashi-saleh-moshmat-kaim-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 114444
+    }
+   ]
+  },
+  {
+   "id": "al-mateen",
+   "name": "AL-Mateen",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/al-mateen/al-mateen-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 90020
+    }
+   ]
+  },
+  {
+   "id": "al-mateen-outline",
+   "name": "AL-Mateen Outline",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/al-mateen-outline/al-mateen-outline-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 176352
+    }
+   ]
+  },
+  {
+   "id": "al-mohanad",
+   "name": "AL-Mohanad",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/al-mohanad/al-mohanad-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 87076
+    }
+   ]
+  },
+  {
+   "id": "al-mujahed-al-anbobi",
+   "name": "Al-Mujahed Al-Anbobi",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/al-mujahed-al-anbobi/al-mujahed-al-anbobi-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 62036
+    }
+   ]
+  },
+  {
+   "id": "al-mujahed-free",
+   "name": "Al-Mujahed Free",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/al-mujahed-free/al-mujahed-free-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 96492
+    }
+   ]
+  },
+  {
+   "id": "alaem",
+   "name": "ALAEM",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/alaem/alaem-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 57764
+    }
+   ]
+  },
+  {
+   "id": "alawi",
+   "name": "ALAWI",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/alawi/alawi-agfa-alawi-hashim-bafageeh.ttf",
+     "label": "Agfa Alawi Hashim Bafageeh",
+     "label_fa": "Agfa Alawi Hashim Bafageeh",
+     "size": 92016
+    }
+   ]
+  },
+  {
+   "id": "azan",
+   "name": "Azan",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/azan/azan-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 109848
+    }
+   ]
+  },
+  {
+   "id": "baasem",
+   "name": "Baasem",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/baasem/baasem-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 40872
+    }
+   ]
+  },
+  {
+   "id": "bd-bardust",
+   "name": "BD Bardust",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/bd-bardust/bd-bardust-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 30692
+    }
+   ]
+  },
+  {
+   "id": "bd-de-la-france",
+   "name": "BD De La France",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/bd-de-la-france/bd-de-la-france-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 28556
+    }
+   ]
+  },
+  {
+   "id": "bd-el-max",
+   "name": "BD El Max",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/bd-el-max/bd-el-max-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 31544
+    }
+   ]
+  },
+  {
+   "id": "bd-geminis",
+   "name": "BD Geminis",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/bd-geminis/bd-geminis-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 43228
+    }
+   ]
+  },
+  {
+   "id": "bd-plakatbau",
+   "name": "BD Plakatbau",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/bd-plakatbau/bd-plakatbau-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 27824
+    }
+   ]
+  },
+  {
+   "id": "bd-sirca",
+   "name": "BD Sirca",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/bd-sirca/bd-sirca-rmx.ttf",
+     "label": "RMX",
+     "label_fa": "RMX",
+     "size": 32620
+    },
+    {
+     "file": "icons/bd-sirca/bd-sirca-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 56788
+    }
+   ]
+  },
+  {
+   "id": "bd-wurst",
+   "name": "BD Wurst",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/bd-wurst/bd-wurst-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 24828
+    }
+   ]
+  },
+  {
+   "id": "bdgala-quadra",
+   "name": "BDGala Quadra",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/bdgala-quadra/bdgala-quadra-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 19140
+    }
+   ]
+  },
+  {
+   "id": "birmingham",
+   "name": "Birmingham",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/birmingham/birmingham-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 59904
+    }
+   ]
+  },
+  {
+   "id": "birmingham-elongated",
+   "name": "Birmingham Elongated",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/birmingham-elongated/birmingham-elongated-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 63312
+    }
+   ]
+  },
+  {
+   "id": "birmingham-sans-serif",
+   "name": "Birmingham Sans Serif",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/birmingham-sans-serif/birmingham-sans-serif-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 47608
+    }
+   ]
+  },
+  {
+   "id": "blaze",
+   "name": "Blaze",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/blaze/blaze-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 137412
+    }
+   ]
+  },
+  {
+   "id": "bolton",
+   "name": "Bolton",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/bolton/bolton-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 31592
+    }
+   ]
+  },
+  {
+   "id": "bolton-sans",
+   "name": "Bolton Sans",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/bolton-sans/bolton-sans-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 48132
+    }
+   ]
+  },
+  {
+   "id": "bolton-sans-embossed",
+   "name": "Bolton Sans Embossed",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/bolton-sans-embossed/bolton-sans-embossed-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 71080
+    }
+   ]
+  },
+  {
+   "id": "bolton-titling-shadowed",
+   "name": "Bolton Titling Shadowed",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/bolton-titling-shadowed/bolton-titling-shadowed-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 77608
+    }
+   ]
+  },
+  {
+   "id": "bookshelf-symbol",
+   "name": "Bookshelf Symbol",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/bookshelf-symbol/bookshelf-symbol-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 54412
+    }
+   ]
+  },
+  {
+   "id": "calligrapher",
+   "name": "Calligrapher",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/calligrapher/calligrapher-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 53484
+    }
+   ]
+  },
+  {
+   "id": "caslon-initials",
+   "name": "Caslon Initials",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/caslon-initials/caslon-initials-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 25104
+    }
+   ]
+  },
+  {
+   "id": "celtic-gaelige",
+   "name": "Celtic Gaelige",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/celtic-gaelige/celtic-gaelige-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 43620
+    }
+   ]
+  },
+  {
+   "id": "chancera",
+   "name": "Chancera",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/chancera/chancera-bold.ttf",
+     "label": "Bold",
+     "label_fa": "ضخیم",
+     "size": 29258
+    },
+    {
+     "file": "icons/chancera/chancera-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 27622
+    }
+   ]
+  },
+  {
+   "id": "cleavers-juvenia-raised",
+   "name": "Cleaver's Juvenia Raised",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/cleavers-juvenia-raised/cleavers-juvenia-raised-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 95749
+    }
+   ]
+  },
+  {
+   "id": "coronation-scot",
+   "name": "Coronation Scot",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/coronation-scot/coronation-scot-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 13488
+    }
+   ]
+  },
+  {
+   "id": "day-roman",
+   "name": "Day Roman",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/day-roman/day-roman-expert.ttf",
+     "label": "Expert",
+     "label_fa": "Expert",
+     "size": 30088
+    }
+   ]
+  },
+  {
+   "id": "deco-type-naskh",
+   "name": "Deco Type Naskh",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/deco-type-naskh/deco-type-naskh-regular.ttf",
+     "label": "regular",
+     "label_fa": "معمولی",
+     "size": 68920
+    }
+   ]
+  },
+  {
+   "id": "deco-type-naskh-extensions",
+   "name": "Deco Type Naskh Extensions",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/deco-type-naskh-extensions/deco-type-naskh-extensions-extensions.ttf",
+     "label": "Extensions",
+     "label_fa": "Extensions",
+     "size": 69668
+    }
+   ]
+  },
+  {
+   "id": "deco-type-naskh-special",
+   "name": "Deco Type Naskh Special",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/deco-type-naskh-special/deco-type-naskh-special-special.ttf",
+     "label": "Special",
+     "label_fa": "Special",
+     "size": 69372
+    }
+   ]
+  },
+  {
+   "id": "deco-type-naskh-swashes",
+   "name": "Deco Type Naskh Swashes",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/deco-type-naskh-swashes/deco-type-naskh-swashes-swashes.ttf",
+     "label": "Swashes",
+     "label_fa": "Swashes",
+     "size": 69652
+    }
+   ]
+  },
+  {
+   "id": "deco-type-naskh-variants",
+   "name": "Deco Type Naskh Variants",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/deco-type-naskh-variants/deco-type-naskh-variants-variants.ttf",
+     "label": "Variants",
+     "label_fa": "Variants",
+     "size": 69428
+    }
+   ]
+  },
+  {
+   "id": "deco-type-thuluth",
+   "name": "Deco Type Thuluth",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/deco-type-thuluth/deco-type-thuluth-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 74176
+    }
+   ]
+  },
+  {
+   "id": "dorood",
+   "name": "Dorood",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/dorood/dorood-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 103880
+    }
+   ]
+  },
+  {
+   "id": "ds-yermak",
+   "name": "DS Yermak",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ds-yermak/ds-yermak-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 83596
+    }
+   ]
+  },
+  {
+   "id": "duvall",
+   "name": "Duvall",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/duvall/duvall-bold.ttf",
+     "label": "Bold",
+     "label_fa": "ضخیم",
+     "size": 24760
+    }
+   ]
+  },
+  {
+   "id": "duvall-condensed",
+   "name": "Duvall Condensed",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/duvall-condensed/duvall-condensed-bold.ttf",
+     "label": "Bold",
+     "label_fa": "ضخیم",
+     "size": 24552
+    },
+    {
+     "file": "icons/duvall-condensed/duvall-condensed-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 23140
+    }
+   ]
+  },
+  {
+   "id": "duvall-small-caps",
+   "name": "Duvall Small Caps",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/duvall-small-caps/duvall-small-caps-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 25468
+    }
+   ]
+  },
+  {
+   "id": "duvall-small-caps-condensed",
+   "name": "Duvall Small Caps Condensed",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/duvall-small-caps-condensed/duvall-small-caps-condensed-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 24592
+    }
+   ]
+  },
+  {
+   "id": "duvall-small-caps-outline",
+   "name": "Duvall Small Caps Outline",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/duvall-small-caps-outline/duvall-small-caps-outline-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 54580
+    }
+   ]
+  },
+  {
+   "id": "exotica",
+   "name": "exotica",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/exotica/exotica-medium.ttf",
+     "label": "Medium",
+     "label_fa": "متوسط",
+     "size": 387344
+    }
+   ]
+  },
+  {
+   "id": "fanan",
+   "name": "Fanan",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/fanan/fanan-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 55172
+    }
+   ]
+  },
+  {
+   "id": "farsymbol1",
+   "name": "Far.Symbol1",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/farsymbol1/farsymbol1-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 192292
+    }
+   ]
+  },
+  {
+   "id": "farsymbol2",
+   "name": "Far.Symbol2",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/farsymbol2/farsymbol2-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 181956
+    }
+   ]
+  },
+  {
+   "id": "farsymbol3",
+   "name": "Far.Symbol3",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/farsymbol3/farsymbol3-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 130740
+    }
+   ]
+  },
+  {
+   "id": "farsymbol4",
+   "name": "Far.Symbol4",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/farsymbol4/farsymbol4-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 114532
+    }
+   ]
+  },
+  {
+   "id": "festival-flourish",
+   "name": "Festival Flourish",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/festival-flourish/festival-flourish-bold.ttf",
+     "label": "Bold",
+     "label_fa": "ضخیم",
+     "size": 34766
+    },
+    {
+     "file": "icons/festival-flourish/festival-flourish-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 34867
+    }
+   ]
+  },
+  {
+   "id": "font-social-icons",
+   "name": "font social icons",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/font-social-icons/font-social-icons-el-harrak-el-harrakblogspotcom-darrati10gmailcom.ttf",
+     "label": "el harrak  el-harrakblogspotcom  darrati10gmailcom",
+     "label_fa": "el harrak  el-harrakblogspotcom  darrati10gmailcom",
+     "size": 123088
+    }
+   ]
+  },
+  {
+   "id": "fraktur-schmuck",
+   "name": "Fraktur-Schmuck",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/fraktur-schmuck/fraktur-schmuck-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 93540
+    }
+   ]
+  },
+  {
+   "id": "freame-plain",
+   "name": "Freame-Plain",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/freame-plain/freame-plain-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 19632
+    }
+   ]
+  },
+  {
+   "id": "freebooter-script-alts",
+   "name": "Freebooter Script - Alts",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/freebooter-script-alts/freebooter-script-alts-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 21824
+    }
+   ]
+  },
+  {
+   "id": "gabriels-angels",
+   "name": "Gabriel's Angels",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/gabriels-angels/gabriels-angels-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 195720
+    }
+   ]
+  },
+  {
+   "id": "hearts-of-lime",
+   "name": "Hearts of Lime",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/hearts-of-lime/hearts-of-lime-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 270456
+    }
+   ]
+  },
+  {
+   "id": "hesham",
+   "name": "Hesham",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/hesham/hesham-normal-traditional.ttf",
+     "label": "Normal Traditional",
+     "label_fa": "Normal Traditional",
+     "size": 92788
+    }
+   ]
+  },
+  {
+   "id": "holo-lens-mdl2-assets",
+   "name": "Holo Lens MDL2 Assets",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/holo-lens-mdl2-assets/holo-lens-mdl2-assets-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 40264
+    }
+   ]
+  },
+  {
+   "id": "ipt-arabic-style",
+   "name": "IPT Arabic Style",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ipt-arabic-style/ipt-arabic-style-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 29392
+    }
+   ]
+  },
+  {
+   "id": "ipt-arshia",
+   "name": "IPT Arshia",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ipt-arshia/ipt-arshia-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 25752
+    }
+   ]
+  },
+  {
+   "id": "ipt-badr",
+   "name": "IPT Badr",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ipt-badr/ipt-badr-bold.ttf",
+     "label": "Bold",
+     "label_fa": "ضخیم",
+     "size": 33588
+    },
+    {
+     "file": "icons/ipt-badr/ipt-badr-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 31872
+    }
+   ]
+  },
+  {
+   "id": "ipt-baran",
+   "name": "IPT Baran",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ipt-baran/ipt-baran-italic.ttf",
+     "label": "Italic",
+     "label_fa": "کج",
+     "size": 45604
+    },
+    {
+     "file": "icons/ipt-baran/ipt-baran-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 43176
+    }
+   ]
+  },
+  {
+   "id": "ipt-baran-outline",
+   "name": "IPT Baran Outline",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ipt-baran-outline/ipt-baran-outline-italic.ttf",
+     "label": "Italic",
+     "label_fa": "کج",
+     "size": 76124
+    },
+    {
+     "file": "icons/ipt-baran-outline/ipt-baran-outline-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 71160
+    }
+   ]
+  },
+  {
+   "id": "ipt-compset",
+   "name": "IPT Compset",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ipt-compset/ipt-compset-bold.ttf",
+     "label": "Bold",
+     "label_fa": "ضخیم",
+     "size": 34172
+    },
+    {
+     "file": "icons/ipt-compset/ipt-compset-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 30980
+    }
+   ]
+  },
+  {
+   "id": "ipt-davat",
+   "name": "IPT Davat",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ipt-davat/ipt-davat-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 34468
+    }
+   ]
+  },
+  {
+   "id": "ipt-elham",
+   "name": "IPT Elham",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ipt-elham/ipt-elham-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 22896
+    }
+   ]
+  },
+  {
+   "id": "ipt-esfehan",
+   "name": "IPT Esfehan",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ipt-esfehan/ipt-esfehan-bold.ttf",
+     "label": "Bold",
+     "label_fa": "ضخیم",
+     "size": 25524
+    }
+   ]
+  },
+  {
+   "id": "ipt-fantezy",
+   "name": "IPT Fantezy",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ipt-fantezy/ipt-fantezy-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 33608
+    }
+   ]
+  },
+  {
+   "id": "ipt-farnaz",
+   "name": "IPT Farnaz",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ipt-farnaz/ipt-farnaz-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 27072
+    }
+   ]
+  },
+  {
+   "id": "ipt-ferdosi",
+   "name": "IPT Ferdosi",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ipt-ferdosi/ipt-ferdosi-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 31644
+    }
+   ]
+  },
+  {
+   "id": "ipt-hamid",
+   "name": "IPT Hamid",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ipt-hamid/ipt-hamid-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 32508
+    }
+   ]
+  },
+  {
+   "id": "ipt-homa",
+   "name": "IPT Homa",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ipt-homa/ipt-homa-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 29036
+    }
+   ]
+  },
+  {
+   "id": "ipt-jadid",
+   "name": "IPT Jadid",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ipt-jadid/ipt-jadid-bold.ttf",
+     "label": "Bold",
+     "label_fa": "ضخیم",
+     "size": 32444
+    }
+   ]
+  },
+  {
+   "id": "ipt-kaj",
+   "name": "IPT Kaj",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ipt-kaj/ipt-kaj-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 36396
+    }
+   ]
+  },
+  {
+   "id": "ipt-kamran",
+   "name": "IPT Kamran",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ipt-kamran/ipt-kamran-bold.ttf",
+     "label": "Bold",
+     "label_fa": "ضخیم",
+     "size": 33700
+    },
+    {
+     "file": "icons/ipt-kamran/ipt-kamran-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 34216
+    }
+   ]
+  },
+  {
+   "id": "ipt-kamran-outline",
+   "name": "IPT Kamran Outline",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ipt-kamran-outline/ipt-kamran-outline-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 54704
+    }
+   ]
+  },
+  {
+   "id": "ipt-karim",
+   "name": "IPT Karim",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ipt-karim/ipt-karim-bold.ttf",
+     "label": "Bold",
+     "label_fa": "ضخیم",
+     "size": 31120
+    },
+    {
+     "file": "icons/ipt-karim/ipt-karim-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 29872
+    }
+   ]
+  },
+  {
+   "id": "ipt-kidnap",
+   "name": "IPT Kidnap",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ipt-kidnap/ipt-kidnap-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 72608
+    }
+   ]
+  },
+  {
+   "id": "ipt-koodak",
+   "name": "IPT Koodak",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ipt-koodak/ipt-koodak-bold.ttf",
+     "label": "Bold",
+     "label_fa": "ضخیم",
+     "size": 31164
+    }
+   ]
+  },
+  {
+   "id": "ipt-koodak-outline",
+   "name": "IPT Koodak Outline",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ipt-koodak-outline/ipt-koodak-outline-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 52224
+    }
+   ]
+  },
+  {
+   "id": "ipt-lotus",
+   "name": "IPT Lotus",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ipt-lotus/ipt-lotus-bold.ttf",
+     "label": "Bold",
+     "label_fa": "ضخیم",
+     "size": 31980
+    },
+    {
+     "file": "icons/ipt-lotus/ipt-lotus-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 32004
+    }
+   ]
+  },
+  {
+   "id": "ipt-mah",
+   "name": "IPT Mah",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ipt-mah/ipt-mah-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 111080
+    }
+   ]
+  },
+  {
+   "id": "ipt-majid-shadow",
+   "name": "IPT Majid Shadow",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ipt-majid-shadow/ipt-majid-shadow-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 46884
+    }
+   ]
+  },
+  {
+   "id": "ipt-mehr",
+   "name": "IPT Mehr",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ipt-mehr/ipt-mehr-bold.ttf",
+     "label": "Bold",
+     "label_fa": "ضخیم",
+     "size": 27784
+    }
+   ]
+  },
+  {
+   "id": "ipt-mitra",
+   "name": "IPT Mitra",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ipt-mitra/ipt-mitra-bold.ttf",
+     "label": "Bold",
+     "label_fa": "ضخیم",
+     "size": 28412
+    },
+    {
+     "file": "icons/ipt-mitra/ipt-mitra-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 31112
+    }
+   ]
+  },
+  {
+   "id": "ipt-nasim",
+   "name": "IPT Nasim",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ipt-nasim/ipt-nasim-bold.ttf",
+     "label": "Bold",
+     "label_fa": "ضخیم",
+     "size": 24356
+    }
+   ]
+  },
+  {
+   "id": "ipt-nazanin",
+   "name": "IPT Nazanin",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ipt-nazanin/ipt-nazanin-bold.ttf",
+     "label": "Bold",
+     "label_fa": "ضخیم",
+     "size": 30372
+    },
+    {
+     "file": "icons/ipt-nazanin/ipt-nazanin-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 30792
+    }
+   ]
+  },
+  {
+   "id": "ipt-nazanin-outline",
+   "name": "IPT Nazanin Outline",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ipt-nazanin-outline/ipt-nazanin-outline-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 53816
+    }
+   ]
+  },
+  {
+   "id": "ipt-niki-outline",
+   "name": "IPT Niki Outline",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ipt-niki-outline/ipt-niki-outline-italic.ttf",
+     "label": "Italic",
+     "label_fa": "کج",
+     "size": 72488
+    },
+    {
+     "file": "icons/ipt-niki-outline/ipt-niki-outline-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 69024
+    }
+   ]
+  },
+  {
+   "id": "ipt-niki-shadow",
+   "name": "IPT Niki Shadow",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ipt-niki-shadow/ipt-niki-shadow-italic.ttf",
+     "label": "Italic",
+     "label_fa": "کج",
+     "size": 79272
+    },
+    {
+     "file": "icons/ipt-niki-shadow/ipt-niki-shadow-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 76716
+    }
+   ]
+  },
+  {
+   "id": "ipt-rose",
+   "name": "IPT Rose",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ipt-rose/ipt-rose-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 76808
+    }
+   ]
+  },
+  {
+   "id": "ipt-roya",
+   "name": "IPT Roya",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ipt-roya/ipt-roya-bold.ttf",
+     "label": "Bold",
+     "label_fa": "ضخیم",
+     "size": 26056
+    },
+    {
+     "file": "icons/ipt-roya/ipt-roya-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 26060
+    }
+   ]
+  },
+  {
+   "id": "ipt-sara",
+   "name": "IPT Sara",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ipt-sara/ipt-sara-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 77344
+    }
+   ]
+  },
+  {
+   "id": "ipt-setareh",
+   "name": "IPT Setareh",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ipt-setareh/ipt-setareh-bold.ttf",
+     "label": "Bold",
+     "label_fa": "ضخیم",
+     "size": 52576
+    }
+   ]
+  },
+  {
+   "id": "ipt-shiraz",
+   "name": "IPT Shiraz",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ipt-shiraz/ipt-shiraz-italic.ttf",
+     "label": "Italic",
+     "label_fa": "کج",
+     "size": 34976
+    },
+    {
+     "file": "icons/ipt-shiraz/ipt-shiraz-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 31900
+    }
+   ]
+  },
+  {
+   "id": "ipt-sina",
+   "name": "IPT Sina",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ipt-sina/ipt-sina-bold.ttf",
+     "label": "Bold",
+     "label_fa": "ضخیم",
+     "size": 23100
+    }
+   ]
+  },
+  {
+   "id": "ipt-tabassom",
+   "name": "IPT Tabassom",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ipt-tabassom/ipt-tabassom-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 31680
+    }
+   ]
+  },
+  {
+   "id": "ipt-tawfig-outline",
+   "name": "IPT Tawfig Outline",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ipt-tawfig-outline/ipt-tawfig-outline-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 52560
+    }
+   ]
+  },
+  {
+   "id": "ipt-titr",
+   "name": "IPT Titr",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ipt-titr/ipt-titr-bold.ttf",
+     "label": "Bold",
+     "label_fa": "ضخیم",
+     "size": 32428
+    }
+   ]
+  },
+  {
+   "id": "ipt-traffic",
+   "name": "IPT Traffic",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ipt-traffic/ipt-traffic-bold.ttf",
+     "label": "Bold",
+     "label_fa": "ضخیم",
+     "size": 25848
+    },
+    {
+     "file": "icons/ipt-traffic/ipt-traffic-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 25196
+    }
+   ]
+  },
+  {
+   "id": "ipt-yagut",
+   "name": "IPT Yagut",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ipt-yagut/ipt-yagut-bold.ttf",
+     "label": "Bold",
+     "label_fa": "ضخیم",
+     "size": 30228
+    },
+    {
+     "file": "icons/ipt-yagut/ipt-yagut-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 30368
+    }
+   ]
+  },
+  {
+   "id": "ipt-yekan",
+   "name": "IPT Yekan",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ipt-yekan/ipt-yekan-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 25944
+    }
+   ]
+  },
+  {
+   "id": "ipt-zar",
+   "name": "IPT Zar",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ipt-zar/ipt-zar-bold.ttf",
+     "label": "Bold",
+     "label_fa": "ضخیم",
+     "size": 32924
+    },
+    {
+     "file": "icons/ipt-zar/ipt-zar-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 30872
+    }
+   ]
+  },
+  {
+   "id": "iransansonly-numeral",
+   "name": "IRANSans(Only Numeral)",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/iransansonly-numeral/iransansonly-numeral-black.ttf",
+     "label": "Black",
+     "label_fa": "سیاه",
+     "size": 6140
+    },
+    {
+     "file": "icons/iransansonly-numeral/iransansonly-numeral-bold.ttf",
+     "label": "Bold",
+     "label_fa": "ضخیم",
+     "size": 6948
+    },
+    {
+     "file": "icons/iransansonly-numeral/iransansonly-numeral-light.ttf",
+     "label": "Light",
+     "label_fa": "روشن",
+     "size": 7932
+    },
+    {
+     "file": "icons/iransansonly-numeral/iransansonly-numeral-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 7428
+    },
+    {
+     "file": "icons/iransansonly-numeral/iransansonly-numeral-ultralight.ttf",
+     "label": "UltraLight",
+     "label_fa": "بسیار روشن",
+     "size": 7720
+    }
+   ]
+  },
+  {
+   "id": "iransansonly-numral",
+   "name": "IRANSans(Only Numral)",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/iransansonly-numral/iransansonly-numral-medium.ttf",
+     "label": "Medium",
+     "label_fa": "متوسط",
+     "size": 7528
+    }
+   ]
+  },
+  {
+   "id": "izhitsa-shadow-ctt",
+   "name": "Izhitsa Shadow CTT",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/izhitsa-shadow-ctt/izhitsa-shadow-ctt-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 56300
+    }
+   ]
+  },
+  {
+   "id": "jacobi",
+   "name": "Jacobi",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/jacobi/jacobi-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 34761
+    }
+   ]
+  },
+  {
+   "id": "jacobi-striped",
+   "name": "Jacobi Striped",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/jacobi-striped/jacobi-striped-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 187435
+    }
+   ]
+  },
+  {
+   "id": "kinigstein-caps",
+   "name": "Kinigstein Caps",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/kinigstein-caps/kinigstein-caps-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 95812
+    }
+   ]
+  },
+  {
+   "id": "kr-heartalicious",
+   "name": "KR Heartalicious",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/kr-heartalicious/kr-heartalicious-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 42192
+    }
+   ]
+  },
+  {
+   "id": "kr-heartfelt",
+   "name": "KR Heartfelt",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/kr-heartfelt/kr-heartfelt-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 37084
+    }
+   ]
+  },
+  {
+   "id": "kr-heartiness",
+   "name": "KR Heartiness",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/kr-heartiness/kr-heartiness-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 26196
+    }
+   ]
+  },
+  {
+   "id": "kr-valentine-dings",
+   "name": "KR Valentine Dings",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/kr-valentine-dings/kr-valentine-dings-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 70964
+    }
+   ]
+  },
+  {
+   "id": "kr-valentines-2006-four",
+   "name": "KR Valentines 2006 Four",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/kr-valentines-2006-four/kr-valentines-2006-four-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 15784
+    }
+   ]
+  },
+  {
+   "id": "kr-valentines-2006-nine",
+   "name": "KR Valentines 2006 Nine",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/kr-valentines-2006-nine/kr-valentines-2006-nine-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 17340
+    }
+   ]
+  },
+  {
+   "id": "kr-valentines-2006-seven",
+   "name": "KR Valentines 2006 Seven",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/kr-valentines-2006-seven/kr-valentines-2006-seven-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 52836
+    }
+   ]
+  },
+  {
+   "id": "kr-valentines-2006-six",
+   "name": "KR Valentines 2006 Six",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/kr-valentines-2006-six/kr-valentines-2006-six-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 10308
+    }
+   ]
+  },
+  {
+   "id": "kr-valentines-2006-three",
+   "name": "KR Valentines 2006 Three",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/kr-valentines-2006-three/kr-valentines-2006-three-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 27092
+    }
+   ]
+  },
+  {
+   "id": "kr-valentines-2006-two",
+   "name": "KR Valentines 2006 Two",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/kr-valentines-2006-two/kr-valentines-2006-two-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 8772
+    }
+   ]
+  },
+  {
+   "id": "lewisham",
+   "name": "Lewisham",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/lewisham/lewisham-bold.ttf",
+     "label": "Bold",
+     "label_fa": "ضخیم",
+     "size": 27144
+    },
+    {
+     "file": "icons/lewisham/lewisham-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 27132
+    }
+   ]
+  },
+  {
+   "id": "lewisham-condensed",
+   "name": "Lewisham Condensed",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/lewisham-condensed/lewisham-condensed-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 26888
+    }
+   ]
+  },
+  {
+   "id": "lewisham-shadow-ii",
+   "name": "Lewisham Shadow II",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/lewisham-shadow-ii/lewisham-shadow-ii-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 41244
+    }
+   ]
+  },
+  {
+   "id": "lewisham-shadowed",
+   "name": "Lewisham Shadowed",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/lewisham-shadowed/lewisham-shadowed-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 40024
+    }
+   ]
+  },
+  {
+   "id": "lewisham-shadowed-wide",
+   "name": "Lewisham Shadowed Wide",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/lewisham-shadowed-wide/lewisham-shadowed-wide-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 38972
+    }
+   ]
+  },
+  {
+   "id": "lewisham-stripe",
+   "name": "Lewisham Stripe",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/lewisham-stripe/lewisham-stripe-bold.ttf",
+     "label": "Bold",
+     "label_fa": "ضخیم",
+     "size": 91888
+    }
+   ]
+  },
+  {
+   "id": "lewisham-wide",
+   "name": "Lewisham Wide",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/lewisham-wide/lewisham-wide-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 26824
+    }
+   ]
+  },
+  {
+   "id": "liturgisch-zierbuchstaben",
+   "name": "Liturgisch Zierbuchstaben",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/liturgisch-zierbuchstaben/liturgisch-zierbuchstaben-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 217052
+    }
+   ]
+  },
+  {
+   "id": "ltzapfino-ligature",
+   "name": "LTZapfino Ligature",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ltzapfino-ligature/ltzapfino-ligature-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 30332
+    }
+   ]
+  },
+  {
+   "id": "luv-n-kisses",
+   "name": "luv n kisses",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/luv-n-kisses/luv-n-kisses-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 34736
+    }
+   ]
+  },
+  {
+   "id": "magic-cards",
+   "name": "Magic Cards",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/magic-cards/magic-cards-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 26188
+    }
+   ]
+  },
+  {
+   "id": "maximillion",
+   "name": "Maximillion",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/maximillion/maximillion-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 67240
+    }
+   ]
+  },
+  {
+   "id": "mj-silicon",
+   "name": "Mj Silicon",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/mj-silicon/mj-silicon-bold.ttf",
+     "label": "Bold",
+     "label_fa": "ضخیم",
+     "size": 58096
+    }
+   ]
+  },
+  {
+   "id": "mj-silicon-outline",
+   "name": "Mj Silicon Outline",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/mj-silicon-outline/mj-silicon-outline-bold.ttf",
+     "label": "Bold",
+     "label_fa": "ضخیم",
+     "size": 65396
+    }
+   ]
+  },
+  {
+   "id": "mj-silicon-wide",
+   "name": "Mj Silicon Wide",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/mj-silicon-wide/mj-silicon-wide-bold.ttf",
+     "label": "Bold",
+     "label_fa": "ضخیم",
+     "size": 40956
+    }
+   ]
+  },
+  {
+   "id": "moga-magdy-soleman",
+   "name": "Moga Magdy Soleman",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/moga-magdy-soleman/moga-magdy-soleman-bold.ttf",
+     "label": "Bold",
+     "label_fa": "ضخیم",
+     "size": 57684
+    }
+   ]
+  },
+  {
+   "id": "mokhtar-font",
+   "name": "Mokhtar Font",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/mokhtar-font/mokhtar-font-agfa-mcs.ttf",
+     "label": "Agfa MCS",
+     "label_fa": "Agfa MCS",
+     "size": 45056
+    }
+   ]
+  },
+  {
+   "id": "mottisfont-no1",
+   "name": "Mottisfont No1",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/mottisfont-no1/mottisfont-no1-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 34727
+    }
+   ]
+  },
+  {
+   "id": "mottisfont-no2",
+   "name": "Mottisfont No2",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/mottisfont-no2/mottisfont-no2-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 34140
+    }
+   ]
+  },
+  {
+   "id": "mottisfont-no3",
+   "name": "Mottisfont No3",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/mottisfont-no3/mottisfont-no3-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 75798
+    }
+   ]
+  },
+  {
+   "id": "mottisfont-no4",
+   "name": "Mottisfont No4",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/mottisfont-no4/mottisfont-no4-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 68192
+    }
+   ]
+  },
+  {
+   "id": "ms-outlook",
+   "name": "MS Outlook",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ms-outlook/ms-outlook-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 17672
+    }
+   ]
+  },
+  {
+   "id": "ms-reference-specialty",
+   "name": "MS Reference Specialty",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ms-reference-specialty/ms-reference-specialty-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 53288
+    }
+   ]
+  },
+  {
+   "id": "mt-extra",
+   "name": "MT Extra",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/mt-extra/mt-extra-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 9024
+    }
+   ]
+  },
+  {
+   "id": "muharam",
+   "name": "Muharam",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/muharam/muharam-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 318772
+    }
+   ]
+  },
+  {
+   "id": "mummy-loves-you",
+   "name": "Mummy Loves You",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/mummy-loves-you/mummy-loves-you-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 21556
+    }
+   ]
+  },
+  {
+   "id": "nemad",
+   "name": "Nemad",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/nemad/nemad-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 19540
+    }
+   ]
+  },
+  {
+   "id": "new-style",
+   "name": "New Style",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/new-style/new-style-bold.ttf",
+     "label": "Bold",
+     "label_fa": "ضخیم",
+     "size": 64408
+    },
+    {
+     "file": "icons/new-style/new-style-bolditalic.ttf",
+     "label": "BoldItalic",
+     "label_fa": "BoldItalic",
+     "size": 66984
+    },
+    {
+     "file": "icons/new-style/new-style-light.ttf",
+     "label": "Light",
+     "label_fa": "روشن",
+     "size": 62356
+    },
+    {
+     "file": "icons/new-style/new-style-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 61344
+    },
+    {
+     "file": "icons/new-style/new-style-romanitalic.ttf",
+     "label": "RomanItalic",
+     "label_fa": "RomanItalic",
+     "size": 65924
+    }
+   ]
+  },
+  {
+   "id": "new-style-condensed",
+   "name": "New Style Condensed",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/new-style-condensed/new-style-condensed-bold.ttf",
+     "label": "Bold",
+     "label_fa": "ضخیم",
+     "size": 63776
+    },
+    {
+     "file": "icons/new-style-condensed/new-style-condensed-bolditalic.ttf",
+     "label": "BoldItalic",
+     "label_fa": "BoldItalic",
+     "size": 67368
+    },
+    {
+     "file": "icons/new-style-condensed/new-style-condensed-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 63436
+    },
+    {
+     "file": "icons/new-style-condensed/new-style-condensed-romanitalic.ttf",
+     "label": "RomanItalic",
+     "label_fa": "RomanItalic",
+     "size": 66320
+    }
+   ]
+  },
+  {
+   "id": "new-style-embossed",
+   "name": "New Style Embossed",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/new-style-embossed/new-style-embossed-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 112348
+    }
+   ]
+  },
+  {
+   "id": "new-style-small-caps",
+   "name": "New Style Small Caps",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/new-style-small-caps/new-style-small-caps-bold.ttf",
+     "label": "Bold",
+     "label_fa": "ضخیم",
+     "size": 65100
+    },
+    {
+     "file": "icons/new-style-small-caps/new-style-small-caps-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 63040
+    }
+   ]
+  },
+  {
+   "id": "new-style-small-caps-embossed",
+   "name": "New Style Small Caps Embossed",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/new-style-small-caps-embossed/new-style-small-caps-embossed-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 100956
+    }
+   ]
+  },
+  {
+   "id": "new-style-titling",
+   "name": "New Style Titling",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/new-style-titling/new-style-titling-bold.ttf",
+     "label": "Bold",
+     "label_fa": "ضخیم",
+     "size": 65044
+    },
+    {
+     "file": "icons/new-style-titling/new-style-titling-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 63516
+    }
+   ]
+  },
+  {
+   "id": "new-style-titling-condensed",
+   "name": "New Style Titling Condensed",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/new-style-titling-condensed/new-style-titling-condensed-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 64552
+    }
+   ]
+  },
+  {
+   "id": "new-style-titling-embossed",
+   "name": "New Style Titling Embossed",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/new-style-titling-embossed/new-style-titling-embossed-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 117784
+    }
+   ]
+  },
+  {
+   "id": "new-style-titling-wide",
+   "name": "New Style Titling Wide",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/new-style-titling-wide/new-style-titling-wide-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 65720
+    }
+   ]
+  },
+  {
+   "id": "new-style-wide",
+   "name": "New Style Wide",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/new-style-wide/new-style-wide-bold.ttf",
+     "label": "Bold",
+     "label_fa": "ضخیم",
+     "size": 65484
+    },
+    {
+     "file": "icons/new-style-wide/new-style-wide-bolditalic.ttf",
+     "label": "BoldItalic",
+     "label_fa": "BoldItalic",
+     "size": 68084
+    },
+    {
+     "file": "icons/new-style-wide/new-style-wide-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 64796
+    },
+    {
+     "file": "icons/new-style-wide/new-style-wide-romanitalic.ttf",
+     "label": "RomanItalic",
+     "label_fa": "RomanItalic",
+     "size": 67432
+    }
+   ]
+  },
+  {
+   "id": "noir-et-blanc",
+   "name": "Noir-et-Blanc",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/noir-et-blanc/noir-et-blanc-bold.ttf",
+     "label": "Bold",
+     "label_fa": "ضخیم",
+     "size": 15300
+    },
+    {
+     "file": "icons/noir-et-blanc/noir-et-blanc-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 14968
+    }
+   ]
+  },
+  {
+   "id": "noodle-script",
+   "name": "Noodle Script",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/noodle-script/noodle-script-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 25840
+    }
+   ]
+  },
+  {
+   "id": "opine",
+   "name": "Opine",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/opine/opine-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 26764
+    }
+   ]
+  },
+  {
+   "id": "pablo",
+   "name": "Pablo",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/pablo/pablo-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 75812
+    }
+   ]
+  },
+  {
+   "id": "pokemon-hollow",
+   "name": "Pokemon Hollow",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/pokemon-hollow/pokemon-hollow-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 56944
+    }
+   ]
+  },
+  {
+   "id": "pokemon-solid",
+   "name": "Pokemon Solid",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/pokemon-solid/pokemon-solid-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 33868
+    }
+   ]
+  },
+  {
+   "id": "priory",
+   "name": "Priory",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/priory/priory-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 52720
+    }
+   ]
+  },
+  {
+   "id": "pyromane",
+   "name": "Pyromane",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/pyromane/pyromane-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 53516
+    }
+   ]
+  },
+  {
+   "id": "scriptina-alternates",
+   "name": "Scriptina - Alternates",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/scriptina-alternates/scriptina-alternates-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 11652
+    }
+   ]
+  },
+  {
+   "id": "segoe-mdl2-assets",
+   "name": "Segoe MDL2 Assets",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/segoe-mdl2-assets/segoe-mdl2-assets-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 261872
+    }
+   ]
+  },
+  {
+   "id": "segoe-ui-symbol",
+   "name": "Segoe UI Symbol",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/segoe-ui-symbol/segoe-ui-symbol-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 2454728
+    }
+   ]
+  },
+  {
+   "id": "shrewsbury",
+   "name": "Shrewsbury",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/shrewsbury/shrewsbury-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 36052
+    }
+   ]
+  },
+  {
+   "id": "shruti",
+   "name": "Shruti",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/shruti/shruti-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 234280
+    }
+   ]
+  },
+  {
+   "id": "silicon",
+   "name": "Silicon",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/silicon/silicon-bold.ttf",
+     "label": "Bold",
+     "label_fa": "ضخیم",
+     "size": 65040
+    }
+   ]
+  },
+  {
+   "id": "silicon-outline",
+   "name": "Silicon Outline",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/silicon-outline/silicon-outline-bold.ttf",
+     "label": "Bold",
+     "label_fa": "ضخیم",
+     "size": 72308
+    }
+   ]
+  },
+  {
+   "id": "silicon-wide",
+   "name": "Silicon Wide",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/silicon-wide/silicon-wide-bold.ttf",
+     "label": "Bold",
+     "label_fa": "ضخیم",
+     "size": 47936
+    }
+   ]
+  },
+  {
+   "id": "skr-head1",
+   "name": "SKR HEAD1",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/skr-head1/skr-head1-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 71512
+    }
+   ]
+  },
+  {
+   "id": "stash-md",
+   "name": "Stash-Md",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/stash-md/stash-md-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 66964
+    }
+   ]
+  },
+  {
+   "id": "sterling",
+   "name": "Sterling",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/sterling/sterling-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 84188
+    }
+   ]
+  },
+  {
+   "id": "sudestada-ends",
+   "name": "Sudestada Ends",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/sudestada-ends/sudestada-ends-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 38268
+    }
+   ]
+  },
+  {
+   "id": "sultan",
+   "name": "Sultan",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/sultan/sultan-medium.ttf",
+     "label": "Medium",
+     "label_fa": "متوسط",
+     "size": 47148
+    },
+    {
+     "file": "icons/sultan/sultan-bold.ttf",
+     "label": "bold",
+     "label_fa": "ضخیم",
+     "size": 45200
+    }
+   ]
+  },
+  {
+   "id": "sultan-free",
+   "name": "sultan - free",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/sultan-free/sultan-free-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 40976
+    }
+   ]
+  },
+  {
+   "id": "sylph",
+   "name": "Sylph",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/sylph/sylph-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 25780
+    }
+   ]
+  },
+  {
+   "id": "symbol",
+   "name": "Symbol",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/symbol/symbol-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 69036
+    }
+   ]
+  },
+  {
+   "id": "tholoth",
+   "name": "Tholoth",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/tholoth/tholoth-bold.ttf",
+     "label": "Bold",
+     "label_fa": "ضخیم",
+     "size": 63240
+    },
+    {
+     "file": "icons/tholoth/tholoth-reguler.ttf",
+     "label": "Reguler",
+     "label_fa": "Reguler",
+     "size": 58676
+    }
+   ]
+  },
+  {
+   "id": "tholoth-rounded",
+   "name": "Tholoth Rounded",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/tholoth-rounded/tholoth-rounded-bold.ttf",
+     "label": "Bold",
+     "label_fa": "ضخیم",
+     "size": 65160
+    },
+    {
+     "file": "icons/tholoth-rounded/tholoth-rounded-reguler.ttf",
+     "label": "Reguler",
+     "label_fa": "Reguler",
+     "size": 59688
+    }
+   ]
+  },
+  {
+   "id": "tinplate-titling-wide",
+   "name": "Tinplate Titling Wide",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/tinplate-titling-wide/tinplate-titling-wide-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 25675
+    }
+   ]
+  },
+  {
+   "id": "u26fog",
+   "name": "u26fog",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/u26fog/u26fog-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 55052
+    }
+   ]
+  },
+  {
+   "id": "valentine",
+   "name": "Valentine",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/valentine/valentine-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 140448
+    }
+   ]
+  },
+  {
+   "id": "vampyres-garden",
+   "name": "Vampyres Garden",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/vampyres-garden/vampyres-garden-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 318324
+    }
+   ]
+  },
+  {
+   "id": "wbxkomik",
+   "name": "WBXKomik",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/wbxkomik/wbxkomik-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 53060
+    }
+   ]
+  },
+  {
+   "id": "webdings",
+   "name": "Webdings",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/webdings/webdings-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 120560
+    }
+   ]
+  },
+  {
+   "id": "wingdings",
+   "name": "Wingdings",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/wingdings/wingdings-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 82180
+    }
+   ]
+  },
+  {
+   "id": "wingdings-alt",
+   "name": "Wingdings Alt",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/wingdings-alt/wingdings-alt-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 65788
+    }
+   ]
+  },
+  {
+   "id": "wingdings-alt-classic",
+   "name": "Wingdings Alt Classic",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/wingdings-alt-classic/wingdings-alt-classic-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 35328
+    }
+   ]
+  },
+  {
+   "id": "wmvalentine1",
+   "name": "wmvalentine1",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/wmvalentine1/wmvalentine1-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 42508
+    }
+   ]
+  },
+  {
+   "id": "writers-condensed",
+   "name": "Writers condensed",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/writers-condensed/writers-condensed-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 16228
+    }
+   ]
+  },
+  {
+   "id": "ygnorant",
+   "name": "Ygnorant",
+   "category": "icons",
+   "weights": [
+    {
+     "file": "icons/ygnorant/ygnorant-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 84384
+    }
+   ]
+  },
+  {
+   "id": "aga-arabesque",
+   "name": "AGA Arabesque",
+   "category": "frames",
+   "weights": [
+    {
+     "file": "frames/aga-arabesque/aga-arabesque-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 119464
+    }
+   ]
+  },
+  {
+   "id": "aga-arabesque-desktop",
+   "name": "AGA Arabesque Desktop",
+   "category": "frames",
+   "weights": [
+    {
+     "file": "frames/aga-arabesque-desktop/aga-arabesque-desktop-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 134644
+    }
+   ]
+  },
+  {
+   "id": "elm-border",
+   "name": "Elm Border",
+   "category": "frames",
+   "weights": [
+    {
+     "file": "frames/elm-border/elm-border-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 87184
+    }
+   ]
+  },
+  {
+   "id": "ipt-niki-border",
+   "name": "IPT Niki Border",
+   "category": "frames",
+   "weights": [
+    {
+     "file": "frames/ipt-niki-border/ipt-niki-border-italic.ttf",
+     "label": "Italic",
+     "label_fa": "کج",
+     "size": 107096
+    },
+    {
+     "file": "frames/ipt-niki-border/ipt-niki-border-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 102080
+    }
+   ]
+  },
+  {
+   "id": "niki-border",
+   "name": "Niki Border",
+   "category": "frames",
+   "weights": [
+    {
+     "file": "frames/niki-border/niki-border-italic.ttf",
+     "label": "Italic",
+     "label_fa": "کج",
+     "size": 162416
+    },
+    {
+     "file": "frames/niki-border/niki-border-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 148336
+    }
+   ]
+  },
+  {
+   "id": "old-antic-decorative",
+   "name": "Old Antic Decorative",
+   "category": "frames",
+   "weights": [
+    {
+     "file": "frames/old-antic-decorative/old-antic-decorative-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 183388
+    }
+   ]
+  },
+  {
+   "id": "abdo-logo",
+   "name": "Abdo Logo",
+   "category": "logos",
+   "weights": [
+    {
+     "file": "logos/abdo-logo/abdo-logo-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 130896
+    }
+   ]
+  },
+  {
+   "id": "pan-am-logo-text",
+   "name": "Pan Am Logo Text",
+   "category": "logos",
+   "weights": [
+    {
+     "file": "logos/pan-am-logo-text/pan-am-logo-text-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 25576
+    }
+   ]
+  },
+  {
+   "id": "sega-logo-font",
+   "name": "SEGA LOGO FONT",
+   "category": "logos",
+   "weights": [
+    {
+     "file": "logos/sega-logo-font/sega-logo-font-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 17300
+    }
+   ]
+  },
+  {
+   "id": "bd-bill-ding",
+   "name": "BD Bill Ding",
+   "category": "misc",
+   "weights": [
+    {
+     "file": "misc/bd-bill-ding/bd-bill-ding-long.ttf",
+     "label": "Long",
+     "label_fa": "Long",
+     "size": 42820
+    },
+    {
+     "file": "misc/bd-bill-ding/bd-bill-ding-regular.ttf",
+     "label": "Regular",
+     "label_fa": "معمولی",
+     "size": 41740
+    }
+   ]
+  }
+ ]
+}
