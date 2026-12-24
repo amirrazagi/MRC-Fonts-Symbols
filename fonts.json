@@ -37,7 +37,8 @@
      "label_fa": "معمولی",
      "size": 112632
     }
-   ]
+   ],
+   "name_fa": "ابو-تار"
   },
   {
    "id": "ac",
@@ -63,7 +64,8 @@
      "label_fa": "معمولی",
      "size": 7640
     }
-   ]
+   ],
+   "name_fa": "اکاد رف"
   },
   {
    "id": "acs-zomorrod",
@@ -76,7 +78,8 @@
      "label_fa": "معمولی",
      "size": 46616
     }
-   ]
+   ],
+   "name_fa": "ACS زومورود"
   },
   {
    "id": "aigdt",
@@ -89,7 +92,8 @@
      "label_fa": "معمولی",
      "size": 28100
     }
-   ]
+   ],
+   "name_fa": "ایگدت"
   },
   {
    "id": "al-hadith1",
@@ -102,7 +106,8 @@
      "label_fa": "معمولی",
      "size": 137856
     }
-   ]
+   ],
+   "name_fa": "ال-Hadith1"
   },
   {
    "id": "al-hadith2",
@@ -115,7 +120,8 @@
      "label_fa": "معمولی",
      "size": 110192
     }
-   ]
+   ],
+   "name_fa": "ال-Hadith2"
   },
   {
    "id": "al-homam",
@@ -128,7 +134,8 @@
      "label_fa": "معمولی",
      "size": 107796
     }
-   ]
+   ],
+   "name_fa": "ال-هومام"
   },
   {
    "id": "al-kharashi",
@@ -141,7 +148,8 @@
      "label_fa": "معمولی",
      "size": 93064
     }
-   ]
+   ],
+   "name_fa": "ال-خاراشی"
   },
   {
    "id": "al-kharashi-66-koufi",
@@ -154,7 +162,8 @@
      "label_fa": "ضخیم",
      "size": 34308
     }
-   ]
+   ],
+   "name_fa": "ال-خاراشی 66 کوفی"
   },
   {
    "id": "al-kharashi-alt",
@@ -167,7 +176,8 @@
      "label_fa": "معمولی",
      "size": 115540
     }
-   ]
+   ],
+   "name_fa": "ال-خاراشی الت"
   },
   {
    "id": "al-kharashi-alt-classic",
@@ -180,7 +190,8 @@
      "label_fa": "معمولی",
      "size": 179540
     }
-   ]
+   ],
+   "name_fa": "ال-خاراشی الت کلاسیک"
   },
   {
    "id": "al-kharashi-koufi",
@@ -193,7 +204,8 @@
      "label_fa": "معمولی",
      "size": 104356
     }
-   ]
+   ],
+   "name_fa": "ال-خاراشی کوفی"
   },
   {
    "id": "al-kharashi-saleh-moshmat-kaim",
@@ -206,7 +218,8 @@
      "label_fa": "معمولی",
      "size": 114444
     }
-   ]
+   ],
+   "name_fa": "ال-خاراشی ساله موشمات کایم"
   },
   {
    "id": "al-mateen",
@@ -219,7 +232,8 @@
      "label_fa": "معمولی",
      "size": 90020
     }
-   ]
+   ],
+   "name_fa": "AL-ماتین"
   },
   {
    "id": "al-mateen-outline",
@@ -232,7 +246,8 @@
      "label_fa": "معمولی",
      "size": 176352
     }
-   ]
+   ],
+   "name_fa": "AL-ماتین وتلین"
   },
   {
    "id": "al-mohanad",
@@ -245,7 +260,8 @@
      "label_fa": "معمولی",
      "size": 87076
     }
-   ]
+   ],
+   "name_fa": "AL-موهاناد"
   },
   {
    "id": "al-mujahed-al-anbobi",
@@ -258,7 +274,8 @@
      "label_fa": "معمولی",
      "size": 62036
     }
-   ]
+   ],
+   "name_fa": "ال-موجاهد ال-انبوبی"
   },
   {
    "id": "al-mujahed-free",
@@ -271,7 +288,8 @@
      "label_fa": "معمولی",
      "size": 96492
     }
-   ]
+   ],
+   "name_fa": "ال-موجاهد فری"
   },
   {
    "id": "alaem",
@@ -284,7 +302,8 @@
      "label_fa": "معمولی",
      "size": 57764
     }
-   ]
+   ],
+   "name_fa": "الام"
   },
   {
    "id": "alawi",
@@ -297,7 +316,8 @@
      "label_fa": "Agfa Alawi Hashim Bafageeh",
      "size": 92016
     }
-   ]
+   ],
+   "name_fa": "الاوی"
   },
   {
    "id": "azan",
@@ -310,7 +330,8 @@
      "label_fa": "معمولی",
      "size": 109848
     }
-   ]
+   ],
+   "name_fa": "ازان"
   },
   {
    "id": "baasem",
@@ -323,7 +344,8 @@
      "label_fa": "معمولی",
      "size": 40872
     }
-   ]
+   ],
+   "name_fa": "باسم"
   },
   {
    "id": "bd-bardust",
@@ -336,7 +358,8 @@
      "label_fa": "معمولی",
      "size": 30692
     }
-   ]
+   ],
+   "name_fa": "BD باردوست"
   },
   {
    "id": "bd-de-la-france",
@@ -349,7 +372,8 @@
      "label_fa": "معمولی",
      "size": 28556
     }
-   ]
+   ],
+   "name_fa": "BD د لا فرانک"
   },
   {
    "id": "bd-el-max",
@@ -362,7 +386,8 @@
      "label_fa": "معمولی",
      "size": 31544
     }
-   ]
+   ],
+   "name_fa": "BD ل ماکس"
   },
   {
    "id": "bd-geminis",
@@ -375,7 +400,8 @@
      "label_fa": "معمولی",
      "size": 43228
     }
-   ]
+   ],
+   "name_fa": "BD گمینیس"
   },
   {
    "id": "bd-plakatbau",
@@ -388,7 +414,8 @@
      "label_fa": "معمولی",
      "size": 27824
     }
-   ]
+   ],
+   "name_fa": "BD پلاکاتباو"
   },
   {
    "id": "bd-sirca",
@@ -407,7 +434,8 @@
      "label_fa": "معمولی",
      "size": 56788
     }
-   ]
+   ],
+   "name_fa": "BD سیرکا"
   },
   {
    "id": "bd-wurst",
@@ -420,7 +448,8 @@
      "label_fa": "معمولی",
      "size": 24828
     }
-   ]
+   ],
+   "name_fa": "BD وورست"
   },
   {
    "id": "bdgala-quadra",
@@ -433,7 +462,8 @@
      "label_fa": "معمولی",
      "size": 19140
     }
-   ]
+   ],
+   "name_fa": "بدگالا قوادرا"
   },
   {
    "id": "birmingham",
@@ -446,7 +476,8 @@
      "label_fa": "معمولی",
      "size": 59904
     }
-   ]
+   ],
+   "name_fa": "بیرمینقام"
   },
   {
    "id": "birmingham-elongated",
@@ -459,7 +490,8 @@
      "label_fa": "معمولی",
      "size": 63312
     }
-   ]
+   ],
+   "name_fa": "بیرمینقام لونگاتد"
   },
   {
    "id": "birmingham-sans-serif",
@@ -472,7 +504,8 @@
      "label_fa": "معمولی",
      "size": 47608
     }
-   ]
+   ],
+   "name_fa": "بیرمینقام سانس سریف"
   },
   {
    "id": "blaze",
@@ -485,7 +518,8 @@
      "label_fa": "معمولی",
      "size": 137412
     }
-   ]
+   ],
+   "name_fa": "بلاز"
   },
   {
    "id": "bolton",
@@ -498,7 +532,8 @@
      "label_fa": "معمولی",
      "size": 31592
     }
-   ]
+   ],
+   "name_fa": "بولتون"
   },
   {
    "id": "bolton-sans",
@@ -511,7 +546,8 @@
      "label_fa": "معمولی",
      "size": 48132
     }
-   ]
+   ],
+   "name_fa": "بولتون سانس"
   },
   {
    "id": "bolton-sans-embossed",
@@ -524,7 +560,8 @@
      "label_fa": "معمولی",
      "size": 71080
     }
-   ]
+   ],
+   "name_fa": "بولتون سانس مبوسد"
   },
   {
    "id": "bolton-titling-shadowed",
@@ -537,7 +574,8 @@
      "label_fa": "معمولی",
      "size": 77608
     }
-   ]
+   ],
+   "name_fa": "بولتون تیتلینگ شادود"
   },
   {
    "id": "bookshelf-symbol",
@@ -550,7 +588,8 @@
      "label_fa": "معمولی",
      "size": 54412
     }
-   ]
+   ],
+   "name_fa": "بوکشلف سیمبول"
   },
   {
    "id": "calligrapher",
@@ -563,7 +602,8 @@
      "label_fa": "معمولی",
      "size": 53484
     }
-   ]
+   ],
+   "name_fa": "کالیگرافر"
   },
   {
    "id": "caslon-initials",
@@ -576,7 +616,8 @@
      "label_fa": "معمولی",
      "size": 25104
     }
-   ]
+   ],
+   "name_fa": "کاسلون ینیتیالس"
   },
   {
    "id": "celtic-gaelige",
@@ -589,7 +630,8 @@
      "label_fa": "معمولی",
      "size": 43620
     }
-   ]
+   ],
+   "name_fa": "کلتیک گالیگ"
   },
   {
    "id": "chancera",
@@ -608,7 +650,8 @@
      "label_fa": "معمولی",
      "size": 27622
     }
-   ]
+   ],
+   "name_fa": "چانکرا"
   },
   {
    "id": "cleavers-juvenia-raised",
@@ -621,7 +664,8 @@
      "label_fa": "معمولی",
      "size": 95749
     }
-   ]
+   ],
+   "name_fa": "کلاور'س جوونیا رایسد"
   },
   {
    "id": "coronation-scot",
@@ -634,7 +678,8 @@
      "label_fa": "معمولی",
      "size": 13488
     }
-   ]
+   ],
+   "name_fa": "کوروناتیون سکوت"
   },
   {
    "id": "day-roman",
@@ -647,7 +692,8 @@
      "label_fa": "Expert",
      "size": 30088
     }
-   ]
+   ],
+   "name_fa": "دی رومان"
   },
   {
    "id": "deco-type-naskh",
@@ -660,7 +706,8 @@
      "label_fa": "معمولی",
      "size": 68920
     }
-   ]
+   ],
+   "name_fa": "دکو تیپ ناسخ"
   },
   {
    "id": "deco-type-naskh-extensions",
@@ -673,7 +720,8 @@
      "label_fa": "Extensions",
      "size": 69668
     }
-   ]
+   ],
+   "name_fa": "دکو تیپ ناسخ کستنسیونس"
   },
   {
    "id": "deco-type-naskh-special",
@@ -686,7 +734,8 @@
      "label_fa": "Special",
      "size": 69372
     }
-   ]
+   ],
+   "name_fa": "دکو تیپ ناسخ سپکیال"
   },
   {
    "id": "deco-type-naskh-swashes",
@@ -699,7 +748,8 @@
      "label_fa": "Swashes",
      "size": 69652
     }
-   ]
+   ],
+   "name_fa": "دکو تیپ ناسخ سواشس"
   },
   {
    "id": "deco-type-naskh-variants",
@@ -712,7 +762,8 @@
      "label_fa": "Variants",
      "size": 69428
     }
-   ]
+   ],
+   "name_fa": "دکو تیپ ناسخ واریانتس"
   },
   {
    "id": "deco-type-thuluth",
@@ -725,7 +776,8 @@
      "label_fa": "معمولی",
      "size": 74176
     }
-   ]
+   ],
+   "name_fa": "دکو تیپ تولوت"
   },
   {
    "id": "dorood",
@@ -738,7 +790,8 @@
      "label_fa": "معمولی",
      "size": 103880
     }
-   ]
+   ],
+   "name_fa": "دورود"
   },
   {
    "id": "ds-yermak",
@@ -751,7 +804,8 @@
      "label_fa": "معمولی",
      "size": 83596
     }
-   ]
+   ],
+   "name_fa": "DS یرماک"
   },
   {
    "id": "duvall",
@@ -764,7 +818,8 @@
      "label_fa": "ضخیم",
      "size": 24760
     }
-   ]
+   ],
+   "name_fa": "دووال"
   },
   {
    "id": "duvall-condensed",
@@ -783,7 +838,8 @@
      "label_fa": "معمولی",
      "size": 23140
     }
-   ]
+   ],
+   "name_fa": "دووال کوندنسد"
   },
   {
    "id": "duvall-small-caps",
@@ -796,7 +852,8 @@
      "label_fa": "معمولی",
      "size": 25468
     }
-   ]
+   ],
+   "name_fa": "دووال سمال کاپس"
   },
   {
    "id": "duvall-small-caps-condensed",
@@ -809,7 +866,8 @@
      "label_fa": "معمولی",
      "size": 24592
     }
-   ]
+   ],
+   "name_fa": "دووال سمال کاپس کوندنسد"
   },
   {
    "id": "duvall-small-caps-outline",
@@ -822,7 +880,8 @@
      "label_fa": "معمولی",
      "size": 54580
     }
-   ]
+   ],
+   "name_fa": "دووال سمال کاپس وتلین"
   },
   {
    "id": "exotica",
@@ -835,7 +894,8 @@
      "label_fa": "متوسط",
      "size": 387344
     }
-   ]
+   ],
+   "name_fa": "کسوتیکا"
   },
   {
    "id": "fanan",
@@ -848,7 +908,8 @@
      "label_fa": "معمولی",
      "size": 55172
     }
-   ]
+   ],
+   "name_fa": "فانان"
   },
   {
    "id": "farsymbol1",
@@ -919,7 +980,8 @@
      "label_fa": "معمولی",
      "size": 34867
     }
-   ]
+   ],
+   "name_fa": "فستیوال فلوریش"
   },
   {
    "id": "font-social-icons",
@@ -932,7 +994,8 @@
      "label_fa": "el harrak  el-harrakblogspotcom  darrati10gmailcom",
      "size": 123088
     }
-   ]
+   ],
+   "name_fa": "فونت سوکیال یکونس"
   },
   {
    "id": "fraktur-schmuck",
@@ -945,7 +1008,8 @@
      "label_fa": "معمولی",
      "size": 93540
     }
-   ]
+   ],
+   "name_fa": "فراکتور-سچموکک"
   },
   {
    "id": "freame-plain",
@@ -958,7 +1022,8 @@
      "label_fa": "معمولی",
      "size": 19632
     }
-   ]
+   ],
+   "name_fa": "فرام-پلاین"
   },
   {
    "id": "freebooter-script-alts",
@@ -971,7 +1036,8 @@
      "label_fa": "معمولی",
      "size": 21824
     }
-   ]
+   ],
+   "name_fa": "فریبوتر سکریپت - التس"
   },
   {
    "id": "gabriels-angels",
@@ -984,7 +1050,8 @@
      "label_fa": "معمولی",
      "size": 195720
     }
-   ]
+   ],
+   "name_fa": "گابریل'س انگلس"
   },
   {
    "id": "hearts-of-lime",
@@ -997,7 +1064,8 @@
      "label_fa": "معمولی",
      "size": 270456
     }
-   ]
+   ],
+   "name_fa": "هارتس وف لیم"
   },
   {
    "id": "hesham",
@@ -1010,7 +1078,8 @@
      "label_fa": "Normal Traditional",
      "size": 92788
     }
-   ]
+   ],
+   "name_fa": "هشام"
   },
   {
    "id": "holo-lens-mdl2-assets",
@@ -1023,7 +1092,8 @@
      "label_fa": "معمولی",
      "size": 40264
     }
-   ]
+   ],
+   "name_fa": "هولو لنس MDL2 استس"
   },
   {
    "id": "ipt-arabic-style",
@@ -1036,7 +1106,8 @@
      "label_fa": "معمولی",
      "size": 29392
     }
-   ]
+   ],
+   "name_fa": "IPT ارابیک ستیل"
   },
   {
    "id": "ipt-arshia",
@@ -1049,7 +1120,8 @@
      "label_fa": "معمولی",
      "size": 25752
     }
-   ]
+   ],
+   "name_fa": "IPT ارشیا"
   },
   {
    "id": "ipt-badr",
@@ -1068,7 +1140,8 @@
      "label_fa": "معمولی",
      "size": 31872
     }
-   ]
+   ],
+   "name_fa": "IPT بادر"
   },
   {
    "id": "ipt-baran",
@@ -1087,7 +1160,8 @@
      "label_fa": "معمولی",
      "size": 43176
     }
-   ]
+   ],
+   "name_fa": "IPT باران"
   },
   {
    "id": "ipt-baran-outline",
@@ -1106,7 +1180,8 @@
      "label_fa": "معمولی",
      "size": 71160
     }
-   ]
+   ],
+   "name_fa": "IPT باران وتلین"
   },
   {
    "id": "ipt-compset",
@@ -1125,7 +1200,8 @@
      "label_fa": "معمولی",
      "size": 30980
     }
-   ]
+   ],
+   "name_fa": "IPT کومپست"
   },
   {
    "id": "ipt-davat",
@@ -1138,7 +1214,8 @@
      "label_fa": "معمولی",
      "size": 34468
     }
-   ]
+   ],
+   "name_fa": "IPT داوات"
   },
   {
    "id": "ipt-elham",
@@ -1151,7 +1228,8 @@
      "label_fa": "معمولی",
      "size": 22896
     }
-   ]
+   ],
+   "name_fa": "IPT لهام"
   },
   {
    "id": "ipt-esfehan",
@@ -1164,7 +1242,8 @@
      "label_fa": "ضخیم",
      "size": 25524
     }
-   ]
+   ],
+   "name_fa": "IPT سفهان"
   },
   {
    "id": "ipt-fantezy",
@@ -1177,7 +1256,8 @@
      "label_fa": "معمولی",
      "size": 33608
     }
-   ]
+   ],
+   "name_fa": "IPT فانتزی"
   },
   {
    "id": "ipt-farnaz",
@@ -1190,7 +1270,8 @@
      "label_fa": "معمولی",
      "size": 27072
     }
-   ]
+   ],
+   "name_fa": "IPT فارناز"
   },
   {
    "id": "ipt-ferdosi",
@@ -1203,7 +1284,8 @@
      "label_fa": "معمولی",
      "size": 31644
     }
-   ]
+   ],
+   "name_fa": "IPT فردوسی"
   },
   {
    "id": "ipt-hamid",
@@ -1216,7 +1298,8 @@
      "label_fa": "معمولی",
      "size": 32508
     }
-   ]
+   ],
+   "name_fa": "IPT هامید"
   },
   {
    "id": "ipt-homa",
@@ -1229,7 +1312,8 @@
      "label_fa": "معمولی",
      "size": 29036
     }
-   ]
+   ],
+   "name_fa": "IPT هوما"
   },
   {
    "id": "ipt-jadid",
@@ -1242,7 +1326,8 @@
      "label_fa": "ضخیم",
      "size": 32444
     }
-   ]
+   ],
+   "name_fa": "IPT جادید"
   },
   {
    "id": "ipt-kaj",
@@ -1255,7 +1340,8 @@
      "label_fa": "معمولی",
      "size": 36396
     }
-   ]
+   ],
+   "name_fa": "IPT کاج"
   },
   {
    "id": "ipt-kamran",
@@ -1274,7 +1360,8 @@
      "label_fa": "معمولی",
      "size": 34216
     }
-   ]
+   ],
+   "name_fa": "IPT کامران"
   },
   {
    "id": "ipt-kamran-outline",
@@ -1287,7 +1374,8 @@
      "label_fa": "معمولی",
      "size": 54704
     }
-   ]
+   ],
+   "name_fa": "IPT کامران وتلین"
   },
   {
    "id": "ipt-karim",
@@ -1306,7 +1394,8 @@
      "label_fa": "معمولی",
      "size": 29872
     }
-   ]
+   ],
+   "name_fa": "IPT کاریم"
   },
   {
    "id": "ipt-kidnap",
@@ -1319,7 +1408,8 @@
      "label_fa": "معمولی",
      "size": 72608
     }
-   ]
+   ],
+   "name_fa": "IPT کیدناپ"
   },
   {
    "id": "ipt-koodak",
@@ -1332,7 +1422,8 @@
      "label_fa": "ضخیم",
      "size": 31164
     }
-   ]
+   ],
+   "name_fa": "IPT کوداک"
   },
   {
    "id": "ipt-koodak-outline",
@@ -1345,7 +1436,8 @@
      "label_fa": "معمولی",
      "size": 52224
     }
-   ]
+   ],
+   "name_fa": "IPT کوداک وتلین"
   },
   {
    "id": "ipt-lotus",
@@ -1364,7 +1456,8 @@
      "label_fa": "معمولی",
      "size": 32004
     }
-   ]
+   ],
+   "name_fa": "IPT لوتوس"
   },
   {
    "id": "ipt-mah",
@@ -1377,7 +1470,8 @@
      "label_fa": "معمولی",
      "size": 111080
     }
-   ]
+   ],
+   "name_fa": "IPT ماه"
   },
   {
    "id": "ipt-majid-shadow",
@@ -1390,7 +1484,8 @@
      "label_fa": "معمولی",
      "size": 46884
     }
-   ]
+   ],
+   "name_fa": "IPT ماجید شادو"
   },
   {
    "id": "ipt-mehr",
@@ -1403,7 +1498,8 @@
      "label_fa": "ضخیم",
      "size": 27784
     }
-   ]
+   ],
+   "name_fa": "IPT مهر"
   },
   {
    "id": "ipt-mitra",
@@ -1422,7 +1518,8 @@
      "label_fa": "معمولی",
      "size": 31112
     }
-   ]
+   ],
+   "name_fa": "IPT میترا"
   },
   {
    "id": "ipt-nasim",
@@ -1435,7 +1532,8 @@
      "label_fa": "ضخیم",
      "size": 24356
     }
-   ]
+   ],
+   "name_fa": "IPT ناسیم"
   },
   {
    "id": "ipt-nazanin",
@@ -1454,7 +1552,8 @@
      "label_fa": "معمولی",
      "size": 30792
     }
-   ]
+   ],
+   "name_fa": "IPT نازانین"
   },
   {
    "id": "ipt-nazanin-outline",
@@ -1467,7 +1566,8 @@
      "label_fa": "معمولی",
      "size": 53816
     }
-   ]
+   ],
+   "name_fa": "IPT نازانین وتلین"
   },
   {
    "id": "ipt-niki-outline",
@@ -1486,7 +1586,8 @@
      "label_fa": "معمولی",
      "size": 69024
     }
-   ]
+   ],
+   "name_fa": "IPT نیکی وتلین"
   },
   {
    "id": "ipt-niki-shadow",
@@ -1505,7 +1606,8 @@
      "label_fa": "معمولی",
      "size": 76716
     }
-   ]
+   ],
+   "name_fa": "IPT نیکی شادو"
   },
   {
    "id": "ipt-rose",
@@ -1518,7 +1620,8 @@
      "label_fa": "معمولی",
      "size": 76808
     }
-   ]
+   ],
+   "name_fa": "IPT روس"
   },
   {
    "id": "ipt-roya",
@@ -1537,7 +1640,8 @@
      "label_fa": "معمولی",
      "size": 26060
     }
-   ]
+   ],
+   "name_fa": "IPT رویا"
   },
   {
    "id": "ipt-sara",
@@ -1550,7 +1654,8 @@
      "label_fa": "معمولی",
      "size": 77344
     }
-   ]
+   ],
+   "name_fa": "IPT سارا"
   },
   {
    "id": "ipt-setareh",
@@ -1563,7 +1668,8 @@
      "label_fa": "ضخیم",
      "size": 52576
     }
-   ]
+   ],
+   "name_fa": "IPT ستاره"
   },
   {
    "id": "ipt-shiraz",
@@ -1582,7 +1688,8 @@
      "label_fa": "معمولی",
      "size": 31900
     }
-   ]
+   ],
+   "name_fa": "IPT شیراز"
   },
   {
    "id": "ipt-sina",
@@ -1595,7 +1702,8 @@
      "label_fa": "ضخیم",
      "size": 23100
     }
-   ]
+   ],
+   "name_fa": "IPT سینا"
   },
   {
    "id": "ipt-tabassom",
@@ -1608,7 +1716,8 @@
      "label_fa": "معمولی",
      "size": 31680
     }
-   ]
+   ],
+   "name_fa": "IPT تاباسوم"
   },
   {
    "id": "ipt-tawfig-outline",
@@ -1621,7 +1730,8 @@
      "label_fa": "معمولی",
      "size": 52560
     }
-   ]
+   ],
+   "name_fa": "IPT تاوفیگ وتلین"
   },
   {
    "id": "ipt-titr",
@@ -1634,7 +1744,8 @@
      "label_fa": "ضخیم",
      "size": 32428
     }
-   ]
+   ],
+   "name_fa": "IPT تیتر"
   },
   {
    "id": "ipt-traffic",
@@ -1653,7 +1764,8 @@
      "label_fa": "معمولی",
      "size": 25196
     }
-   ]
+   ],
+   "name_fa": "IPT ترافیک"
   },
   {
    "id": "ipt-yagut",
@@ -1672,7 +1784,8 @@
      "label_fa": "معمولی",
      "size": 30368
     }
-   ]
+   ],
+   "name_fa": "IPT یاگوت"
   },
   {
    "id": "ipt-yekan",
@@ -1685,7 +1798,8 @@
      "label_fa": "معمولی",
      "size": 25944
     }
-   ]
+   ],
+   "name_fa": "IPT یکان"
   },
   {
    "id": "ipt-zar",
@@ -1704,7 +1818,8 @@
      "label_fa": "معمولی",
      "size": 30872
     }
-   ]
+   ],
+   "name_fa": "IPT زار"
   },
   {
    "id": "iransansonly-numeral",
@@ -1741,7 +1856,8 @@
      "label_fa": "بسیار روشن",
      "size": 7720
     }
-   ]
+   ],
+   "name_fa": "یرانسانس(ونلی نومرال)"
   },
   {
    "id": "iransansonly-numral",
@@ -1754,7 +1870,8 @@
      "label_fa": "متوسط",
      "size": 7528
     }
-   ]
+   ],
+   "name_fa": "یرانسانس(ونلی نومرال)"
   },
   {
    "id": "izhitsa-shadow-ctt",
@@ -1767,7 +1884,8 @@
      "label_fa": "معمولی",
      "size": 56300
     }
-   ]
+   ],
+   "name_fa": "یژیتسا شادو CTT"
   },
   {
    "id": "jacobi",
@@ -1780,7 +1898,8 @@
      "label_fa": "معمولی",
      "size": 34761
     }
-   ]
+   ],
+   "name_fa": "جاکوبی"
   },
   {
    "id": "jacobi-striped",
@@ -1793,7 +1912,8 @@
      "label_fa": "معمولی",
      "size": 187435
     }
-   ]
+   ],
+   "name_fa": "جاکوبی ستریپد"
   },
   {
    "id": "kinigstein-caps",
@@ -1806,7 +1926,8 @@
      "label_fa": "معمولی",
      "size": 95812
     }
-   ]
+   ],
+   "name_fa": "کینیگستین کاپس"
   },
   {
    "id": "kr-heartalicious",
@@ -1819,7 +1940,8 @@
      "label_fa": "معمولی",
      "size": 42192
     }
-   ]
+   ],
+   "name_fa": "KR هارتالیکیوس"
   },
   {
    "id": "kr-heartfelt",
@@ -1832,7 +1954,8 @@
      "label_fa": "معمولی",
      "size": 37084
     }
-   ]
+   ],
+   "name_fa": "KR هارتفلت"
   },
   {
    "id": "kr-heartiness",
@@ -1845,7 +1968,8 @@
      "label_fa": "معمولی",
      "size": 26196
     }
-   ]
+   ],
+   "name_fa": "KR هارتینس"
   },
   {
    "id": "kr-valentine-dings",
@@ -1858,7 +1982,8 @@
      "label_fa": "معمولی",
      "size": 70964
     }
-   ]
+   ],
+   "name_fa": "KR والنتین دینگس"
   },
   {
    "id": "kr-valentines-2006-four",
@@ -1871,7 +1996,8 @@
      "label_fa": "معمولی",
      "size": 15784
     }
-   ]
+   ],
+   "name_fa": "KR والنتینس 2006 فور"
   },
   {
    "id": "kr-valentines-2006-nine",
@@ -1884,7 +2010,8 @@
      "label_fa": "معمولی",
      "size": 17340
     }
-   ]
+   ],
+   "name_fa": "KR والنتینس 2006 نین"
   },
   {
    "id": "kr-valentines-2006-seven",
@@ -1897,7 +2024,8 @@
      "label_fa": "معمولی",
      "size": 52836
     }
-   ]
+   ],
+   "name_fa": "KR والنتینس 2006 سون"
   },
   {
    "id": "kr-valentines-2006-six",
@@ -1910,7 +2038,8 @@
      "label_fa": "معمولی",
      "size": 10308
     }
-   ]
+   ],
+   "name_fa": "KR والنتینس 2006 سیکس"
   },
   {
    "id": "kr-valentines-2006-three",
@@ -1923,7 +2052,8 @@
      "label_fa": "معمولی",
      "size": 27092
     }
-   ]
+   ],
+   "name_fa": "KR والنتینس 2006 تری"
   },
   {
    "id": "kr-valentines-2006-two",
@@ -1936,7 +2066,8 @@
      "label_fa": "معمولی",
      "size": 8772
     }
-   ]
+   ],
+   "name_fa": "KR والنتینس 2006 توو"
   },
   {
    "id": "lewisham",
@@ -1955,7 +2086,8 @@
      "label_fa": "معمولی",
      "size": 27132
     }
-   ]
+   ],
+   "name_fa": "لویشام"
   },
   {
    "id": "lewisham-condensed",
@@ -1968,7 +2100,8 @@
      "label_fa": "معمولی",
      "size": 26888
     }
-   ]
+   ],
+   "name_fa": "لویشام کوندنسد"
   },
   {
    "id": "lewisham-shadow-ii",
@@ -1981,7 +2114,8 @@
      "label_fa": "معمولی",
      "size": 41244
     }
-   ]
+   ],
+   "name_fa": "لویشام شادو II"
   },
   {
    "id": "lewisham-shadowed",
@@ -1994,7 +2128,8 @@
      "label_fa": "معمولی",
      "size": 40024
     }
-   ]
+   ],
+   "name_fa": "لویشام شادود"
   },
   {
    "id": "lewisham-shadowed-wide",
@@ -2007,7 +2142,8 @@
      "label_fa": "معمولی",
      "size": 38972
     }
-   ]
+   ],
+   "name_fa": "لویشام شادود وید"
   },
   {
    "id": "lewisham-stripe",
@@ -2020,7 +2156,8 @@
      "label_fa": "ضخیم",
      "size": 91888
     }
-   ]
+   ],
+   "name_fa": "لویشام ستریپ"
   },
   {
    "id": "lewisham-wide",
@@ -2033,7 +2170,8 @@
      "label_fa": "معمولی",
      "size": 26824
     }
-   ]
+   ],
+   "name_fa": "لویشام وید"
   },
   {
    "id": "liturgisch-zierbuchstaben",
@@ -2046,7 +2184,8 @@
      "label_fa": "معمولی",
      "size": 217052
     }
-   ]
+   ],
+   "name_fa": "لیتورگیسچ زیربوچستابن"
   },
   {
    "id": "ltzapfino-ligature",
@@ -2059,7 +2198,8 @@
      "label_fa": "معمولی",
      "size": 30332
     }
-   ]
+   ],
+   "name_fa": "لتزاپفینو لیگاتور"
   },
   {
    "id": "luv-n-kisses",
@@ -2072,7 +2212,8 @@
      "label_fa": "معمولی",
      "size": 34736
     }
-   ]
+   ],
+   "name_fa": "لوو ن کیسس"
   },
   {
    "id": "magic-cards",
@@ -2085,7 +2226,8 @@
      "label_fa": "معمولی",
      "size": 26188
     }
-   ]
+   ],
+   "name_fa": "ماگیک کاردس"
   },
   {
    "id": "maximillion",
@@ -2098,7 +2240,8 @@
      "label_fa": "معمولی",
      "size": 67240
     }
-   ]
+   ],
+   "name_fa": "ماکسیمیلیون"
   },
   {
    "id": "mj-silicon",
@@ -2111,7 +2254,8 @@
      "label_fa": "ضخیم",
      "size": 58096
     }
-   ]
+   ],
+   "name_fa": "مج سیلیکون"
   },
   {
    "id": "mj-silicon-outline",
@@ -2124,7 +2268,8 @@
      "label_fa": "ضخیم",
      "size": 65396
     }
-   ]
+   ],
+   "name_fa": "مج سیلیکون وتلین"
   },
   {
    "id": "mj-silicon-wide",
@@ -2137,7 +2282,8 @@
      "label_fa": "ضخیم",
      "size": 40956
     }
-   ]
+   ],
+   "name_fa": "مج سیلیکون وید"
   },
   {
    "id": "moga-magdy-soleman",
@@ -2150,7 +2296,8 @@
      "label_fa": "ضخیم",
      "size": 57684
     }
-   ]
+   ],
+   "name_fa": "موگا ماگدی سولمان"
   },
   {
    "id": "mokhtar-font",
@@ -2163,7 +2310,8 @@
      "label_fa": "Agfa MCS",
      "size": 45056
     }
-   ]
+   ],
+   "name_fa": "موختار فونت"
   },
   {
    "id": "mottisfont-no1",
@@ -2176,7 +2324,8 @@
      "label_fa": "معمولی",
      "size": 34727
     }
-   ]
+   ],
+   "name_fa": "موتیسفونت No1"
   },
   {
    "id": "mottisfont-no2",
@@ -2189,7 +2338,8 @@
      "label_fa": "معمولی",
      "size": 34140
     }
-   ]
+   ],
+   "name_fa": "موتیسفونت No2"
   },
   {
    "id": "mottisfont-no3",
@@ -2202,7 +2352,8 @@
      "label_fa": "معمولی",
      "size": 75798
     }
-   ]
+   ],
+   "name_fa": "موتیسفونت No3"
   },
   {
    "id": "mottisfont-no4",
@@ -2215,7 +2366,8 @@
      "label_fa": "معمولی",
      "size": 68192
     }
-   ]
+   ],
+   "name_fa": "موتیسفونت No4"
   },
   {
    "id": "ms-outlook",
@@ -2228,7 +2380,8 @@
      "label_fa": "معمولی",
      "size": 17672
     }
-   ]
+   ],
+   "name_fa": "MS وتلوک"
   },
   {
    "id": "ms-reference-specialty",
@@ -2241,7 +2394,8 @@
      "label_fa": "معمولی",
      "size": 53288
     }
-   ]
+   ],
+   "name_fa": "MS رفرنک سپکیالتی"
   },
   {
    "id": "mt-extra",
@@ -2254,7 +2408,8 @@
      "label_fa": "معمولی",
      "size": 9024
     }
-   ]
+   ],
+   "name_fa": "MT کسترا"
   },
   {
    "id": "muharam",
@@ -2267,7 +2422,8 @@
      "label_fa": "معمولی",
      "size": 318772
     }
-   ]
+   ],
+   "name_fa": "موهارام"
   },
   {
    "id": "mummy-loves-you",
@@ -2280,7 +2436,8 @@
      "label_fa": "معمولی",
      "size": 21556
     }
-   ]
+   ],
+   "name_fa": "مومی لووس یو"
   },
   {
    "id": "nemad",
@@ -2293,7 +2450,8 @@
      "label_fa": "معمولی",
      "size": 19540
     }
-   ]
+   ],
+   "name_fa": "نماد"
   },
   {
    "id": "new-style",
@@ -2330,7 +2488,8 @@
      "label_fa": "RomanItalic",
      "size": 65924
     }
-   ]
+   ],
+   "name_fa": "نو ستیل"
   },
   {
    "id": "new-style-condensed",
@@ -2361,7 +2520,8 @@
      "label_fa": "RomanItalic",
      "size": 66320
     }
-   ]
+   ],
+   "name_fa": "نو ستیل کوندنسد"
   },
   {
    "id": "new-style-embossed",
@@ -2374,7 +2534,8 @@
      "label_fa": "معمولی",
      "size": 112348
     }
-   ]
+   ],
+   "name_fa": "نو ستیل مبوسد"
   },
   {
    "id": "new-style-small-caps",
@@ -2393,7 +2554,8 @@
      "label_fa": "معمولی",
      "size": 63040
     }
-   ]
+   ],
+   "name_fa": "نو ستیل سمال کاپس"
   },
   {
    "id": "new-style-small-caps-embossed",
@@ -2406,7 +2568,8 @@
      "label_fa": "معمولی",
      "size": 100956
     }
-   ]
+   ],
+   "name_fa": "نو ستیل سمال کاپس مبوسد"
   },
   {
    "id": "new-style-titling",
@@ -2425,7 +2588,8 @@
      "label_fa": "معمولی",
      "size": 63516
     }
-   ]
+   ],
+   "name_fa": "نو ستیل تیتلینگ"
   },
   {
    "id": "new-style-titling-condensed",
@@ -2438,7 +2602,8 @@
      "label_fa": "معمولی",
      "size": 64552
     }
-   ]
+   ],
+   "name_fa": "نو ستیل تیتلینگ کوندنسد"
   },
   {
    "id": "new-style-titling-embossed",
@@ -2451,7 +2616,8 @@
      "label_fa": "معمولی",
      "size": 117784
     }
-   ]
+   ],
+   "name_fa": "نو ستیل تیتلینگ مبوسد"
   },
   {
    "id": "new-style-titling-wide",
@@ -2464,7 +2630,8 @@
      "label_fa": "معمولی",
      "size": 65720
     }
-   ]
+   ],
+   "name_fa": "نو ستیل تیتلینگ وید"
   },
   {
    "id": "new-style-wide",
@@ -2495,7 +2662,8 @@
      "label_fa": "RomanItalic",
      "size": 67432
     }
-   ]
+   ],
+   "name_fa": "نو ستیل وید"
   },
   {
    "id": "noir-et-blanc",
@@ -2514,7 +2682,8 @@
      "label_fa": "معمولی",
      "size": 14968
     }
-   ]
+   ],
+   "name_fa": "نویر-ت-بلانک"
   },
   {
    "id": "noodle-script",
@@ -2527,7 +2696,8 @@
      "label_fa": "معمولی",
      "size": 25840
     }
-   ]
+   ],
+   "name_fa": "نودل سکریپت"
   },
   {
    "id": "opine",
@@ -2540,7 +2710,8 @@
      "label_fa": "معمولی",
      "size": 26764
     }
-   ]
+   ],
+   "name_fa": "وپین"
   },
   {
    "id": "pablo",
@@ -2553,7 +2724,8 @@
      "label_fa": "معمولی",
      "size": 75812
     }
-   ]
+   ],
+   "name_fa": "پابلو"
   },
   {
    "id": "pokemon-hollow",
@@ -2566,7 +2738,8 @@
      "label_fa": "معمولی",
      "size": 56944
     }
-   ]
+   ],
+   "name_fa": "پوکمون هولو"
   },
   {
    "id": "pokemon-solid",
@@ -2579,7 +2752,8 @@
      "label_fa": "معمولی",
      "size": 33868
     }
-   ]
+   ],
+   "name_fa": "پوکمون سولید"
   },
   {
    "id": "priory",
@@ -2592,7 +2766,8 @@
      "label_fa": "معمولی",
      "size": 52720
     }
-   ]
+   ],
+   "name_fa": "پریوری"
   },
   {
    "id": "pyromane",
@@ -2605,7 +2780,8 @@
      "label_fa": "معمولی",
      "size": 53516
     }
-   ]
+   ],
+   "name_fa": "پیرومان"
   },
   {
    "id": "scriptina-alternates",
@@ -2618,7 +2794,8 @@
      "label_fa": "معمولی",
      "size": 11652
     }
-   ]
+   ],
+   "name_fa": "سکریپتینا - الترناتس"
   },
   {
    "id": "segoe-mdl2-assets",
@@ -2631,7 +2808,8 @@
      "label_fa": "معمولی",
      "size": 261872
     }
-   ]
+   ],
+   "name_fa": "سگو MDL2 استس"
   },
   {
    "id": "segoe-ui-symbol",
@@ -2644,7 +2822,8 @@
      "label_fa": "معمولی",
      "size": 2454728
     }
-   ]
+   ],
+   "name_fa": "سگو UI سیمبول"
   },
   {
    "id": "shrewsbury",
@@ -2657,7 +2836,8 @@
      "label_fa": "معمولی",
      "size": 36052
     }
-   ]
+   ],
+   "name_fa": "شروسبوری"
   },
   {
    "id": "shruti",
@@ -2670,7 +2850,8 @@
      "label_fa": "معمولی",
      "size": 234280
     }
-   ]
+   ],
+   "name_fa": "شروتی"
   },
   {
    "id": "silicon",
@@ -2683,7 +2864,8 @@
      "label_fa": "ضخیم",
      "size": 65040
     }
-   ]
+   ],
+   "name_fa": "سیلیکون"
   },
   {
    "id": "silicon-outline",
@@ -2696,7 +2878,8 @@
      "label_fa": "ضخیم",
      "size": 72308
     }
-   ]
+   ],
+   "name_fa": "سیلیکون وتلین"
   },
   {
    "id": "silicon-wide",
@@ -2709,7 +2892,8 @@
      "label_fa": "ضخیم",
      "size": 47936
     }
-   ]
+   ],
+   "name_fa": "سیلیکون وید"
   },
   {
    "id": "skr-head1",
@@ -2735,7 +2919,8 @@
      "label_fa": "معمولی",
      "size": 66964
     }
-   ]
+   ],
+   "name_fa": "ستاش-مد"
   },
   {
    "id": "sterling",
@@ -2748,7 +2933,8 @@
      "label_fa": "معمولی",
      "size": 84188
     }
-   ]
+   ],
+   "name_fa": "سترلینگ"
   },
   {
    "id": "sudestada-ends",
@@ -2761,7 +2947,8 @@
      "label_fa": "معمولی",
      "size": 38268
     }
-   ]
+   ],
+   "name_fa": "سودستادا ندس"
   },
   {
    "id": "sultan",
@@ -2780,7 +2967,8 @@
      "label_fa": "ضخیم",
      "size": 45200
     }
-   ]
+   ],
+   "name_fa": "سولتان"
   },
   {
    "id": "sultan-free",
@@ -2793,7 +2981,8 @@
      "label_fa": "معمولی",
      "size": 40976
     }
-   ]
+   ],
+   "name_fa": "سولتان - فری"
   },
   {
    "id": "sylph",
@@ -2806,7 +2995,8 @@
      "label_fa": "معمولی",
      "size": 25780
     }
-   ]
+   ],
+   "name_fa": "سیلف"
   },
   {
    "id": "symbol",
@@ -2819,7 +3009,8 @@
      "label_fa": "معمولی",
      "size": 69036
     }
-   ]
+   ],
+   "name_fa": "سیمبول"
   },
   {
    "id": "tholoth",
@@ -2838,7 +3029,8 @@
      "label_fa": "Reguler",
      "size": 58676
     }
-   ]
+   ],
+   "name_fa": "تولوت"
   },
   {
    "id": "tholoth-rounded",
@@ -2857,7 +3049,8 @@
      "label_fa": "Reguler",
      "size": 59688
     }
-   ]
+   ],
+   "name_fa": "تولوت روندد"
   },
   {
    "id": "tinplate-titling-wide",
@@ -2870,7 +3063,8 @@
      "label_fa": "معمولی",
      "size": 25675
     }
-   ]
+   ],
+   "name_fa": "تینپلات تیتلینگ وید"
   },
   {
    "id": "u26fog",
@@ -2896,7 +3090,8 @@
      "label_fa": "معمولی",
      "size": 140448
     }
-   ]
+   ],
+   "name_fa": "والنتین"
   },
   {
    "id": "vampyres-garden",
@@ -2909,7 +3104,8 @@
      "label_fa": "معمولی",
      "size": 318324
     }
-   ]
+   ],
+   "name_fa": "وامپیرس گاردن"
   },
   {
    "id": "wbxkomik",
@@ -2922,7 +3118,8 @@
      "label_fa": "معمولی",
      "size": 53060
     }
-   ]
+   ],
+   "name_fa": "وبکسکومیک"
   },
   {
    "id": "webdings",
@@ -2935,7 +3132,8 @@
      "label_fa": "معمولی",
      "size": 120560
     }
-   ]
+   ],
+   "name_fa": "وبدینگس"
   },
   {
    "id": "wingdings",
@@ -2948,7 +3146,8 @@
      "label_fa": "معمولی",
      "size": 82180
     }
-   ]
+   ],
+   "name_fa": "وینگدینگس"
   },
   {
    "id": "wingdings-alt",
@@ -2961,7 +3160,8 @@
      "label_fa": "معمولی",
      "size": 65788
     }
-   ]
+   ],
+   "name_fa": "وینگدینگس الت"
   },
   {
    "id": "wingdings-alt-classic",
@@ -2974,7 +3174,8 @@
      "label_fa": "معمولی",
      "size": 35328
     }
-   ]
+   ],
+   "name_fa": "وینگدینگس الت کلاسیک"
   },
   {
    "id": "wmvalentine1",
@@ -3000,7 +3201,8 @@
      "label_fa": "معمولی",
      "size": 16228
     }
-   ]
+   ],
+   "name_fa": "وریترس کوندنسد"
   },
   {
    "id": "ygnorant",
@@ -3013,7 +3215,8 @@
      "label_fa": "معمولی",
      "size": 84384
     }
-   ]
+   ],
+   "name_fa": "یگنورانت"
   },
   {
    "id": "aga-arabesque",
@@ -3026,7 +3229,8 @@
      "label_fa": "معمولی",
      "size": 119464
     }
-   ]
+   ],
+   "name_fa": "AGA ارابسقو"
   },
   {
    "id": "aga-arabesque-desktop",
@@ -3039,7 +3243,8 @@
      "label_fa": "معمولی",
      "size": 134644
     }
-   ]
+   ],
+   "name_fa": "AGA ارابسقو دسکتوپ"
   },
   {
    "id": "elm-border",
@@ -3052,7 +3257,8 @@
      "label_fa": "معمولی",
      "size": 87184
     }
-   ]
+   ],
+   "name_fa": "لم بوردر"
   },
   {
    "id": "ipt-niki-border",
@@ -3071,7 +3277,8 @@
      "label_fa": "معمولی",
      "size": 102080
     }
-   ]
+   ],
+   "name_fa": "IPT نیکی بوردر"
   },
   {
    "id": "niki-border",
@@ -3090,7 +3297,8 @@
      "label_fa": "معمولی",
      "size": 148336
     }
-   ]
+   ],
+   "name_fa": "نیکی بوردر"
   },
   {
    "id": "old-antic-decorative",
@@ -3103,7 +3311,8 @@
      "label_fa": "معمولی",
      "size": 183388
     }
-   ]
+   ],
+   "name_fa": "ولد انتیک دکوراتیو"
   },
   {
    "id": "abdo-logo",
@@ -3116,7 +3325,8 @@
      "label_fa": "معمولی",
      "size": 130896
     }
-   ]
+   ],
+   "name_fa": "ابدو لوگو"
   },
   {
    "id": "pan-am-logo-text",
@@ -3129,7 +3339,8 @@
      "label_fa": "معمولی",
      "size": 25576
     }
-   ]
+   ],
+   "name_fa": "پان ام لوگو تکست"
   },
   {
    "id": "sega-logo-font",
@@ -3142,7 +3353,8 @@
      "label_fa": "معمولی",
      "size": 17300
     }
-   ]
+   ],
+   "name_fa": "سگا لوگو فونت"
   },
   {
    "id": "bd-bill-ding",
@@ -3161,7 +3373,8 @@
      "label_fa": "معمولی",
      "size": 41740
     }
-   ]
+   ],
+   "name_fa": "BD بیل دینگ"
   }
  ]
 }
